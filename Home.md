@@ -19,3 +19,7 @@ Hill-climbing search https://blog.csdn.net/XRYMIBZ/article/details/72676791?spm=
 forward greedy search
 
 backward greedy search
+
+recursive best first search
+
+simulated annealing search https://blog.csdn.net/AI_BigData_wh/article/details/77943787 https://www.cnblogs.com/dengfaheng/p/9245587.html
