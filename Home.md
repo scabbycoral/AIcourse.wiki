@@ -14,7 +14,7 @@ bidirectional search
 
 best first search
 
-Best-First-Search(Graph g, Node start)
+`Best-First-Search(Graph g, Node start)
     1) Create an empty PriorityQueue
        PriorityQueue pq;
     2) Insert "start" in pq.
@@ -29,4 +29,4 @@ Best-First-Search(Graph g, Node start)
                     Mark v "Visited"                    
                     pq.insert(v)
              Mark u "Examined"                    
-End procedure
+End procedure`
