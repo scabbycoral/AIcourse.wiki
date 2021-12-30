@@ -12,36 +12,4 @@ bidirectional search
 
 1.是绝对对称的吗
 
-best first search
-
-`Best-First-Search(Graph g, Node start)
-
-    1) Create an empty PriorityQueue
-
-       PriorityQueue pq;
-
-    2) Insert "start" in pq.
-
-       pq.insert(start)
-
-    3) Until PriorityQueue is empty
-
-          u = PriorityQueue.DeleteMin
-
-          If u is the goal
-
-             Exit
-
-          Else
-
-             Foreach neighbor v of u
-
-                If v "Unvisited"
-
-                    Mark v "Visited"   
-                 
-                    pq.insert(v)
-
-             Mark u "Examined"      
-              
-End procedure`
+best first search https://www.geeksforgeeks.org/best-first-search-informed-search/
