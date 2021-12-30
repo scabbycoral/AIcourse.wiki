@@ -10,3 +10,4 @@ iterative deepening search
 
 bidirectional search
 
+1.是绝对对称的吗
